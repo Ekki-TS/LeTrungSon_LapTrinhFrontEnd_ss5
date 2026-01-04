@@ -1,0 +1,16 @@
+.info {
+    background-color: #f2f4f7;
+    padding: 20px 30px;
+    font-family: Arial, sans-serif;
+}
+
+.info h2 {
+    color: #1e90ff;
+    text-align: center;
+    margin: 15px 0 10px;
+}
+
+.info p {
+    margin: 5px 0;
+    line-height: 1.6;
+}

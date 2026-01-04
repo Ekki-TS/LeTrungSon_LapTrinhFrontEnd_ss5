@@ -1,0 +1,36 @@
+.services {
+    background-color: #f2f4f7;
+    padding: 20px;
+   
+}
+
+.services h2 {
+    color: #1e90ff;
+    text-align: center;
+    margin: 0;
+}
+
+.services .desc {
+    text-align: center;
+    margin: 5px 0 15px;
+}
+
+.services ul {
+    padding-left: 20px;
+}
+
+.services li {
+    margin: 5px 0;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+.strike {
+    text-decoration: line-through;
+}
+
+.note{
+    word-spacing: normal;
+}
